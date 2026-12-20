@@ -9,3 +9,5 @@ Main Node22 CI22 cases and foundation21 passed. The clean registry install passe
 The website/API is unchanged by this release. Original SalesDrone dirty .agents work remains untouched. Working checkout: /Users/theharithsa/.codex/workspaces/salesdrone-mcp. Historical1.1.0 publication/screenshots retain their original source/hash evidence in docs/releases/1.1.0.json and docs/screenshots/manifest.json.
 
 No implementation is carried over. Next packaged changes require a new candidate version, linked issue and checked PR. Never overwrite/recycle npm versions or tags, put runtime PATs in CI, or log request/result/contact/attachment bytes. Read AGENTS.md and current Git/PR/npm state before relying on this handoff.
+
+Dependency maintenance for PRs #14, #15 and #16 updates the MCP client's development dependency cross-spawn to 7.1.2. Local Node 24 verification passed all 22 tests, including stdio and decoded OTLP, and the npm audit reported zero vulnerabilities. Check the combined PR's Node 22 verification and reconcile npm at 1.2.0 after merge.
