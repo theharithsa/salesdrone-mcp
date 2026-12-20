@@ -9,3 +9,5 @@ Canonical provider avinyatech.salesdrone.mcp.sdlc now uses conventional CloudEve
 See docs/releases/1.1.0.json and docs/delivery.md. Evidence is revision-bound; inspect current runs before making new claims. No unfinished implementation remains; next work must use its own linked issue/checked PR. Operational/docs-only changes need no new tarball when packaged paths are identical; CI rejects unchanged-version packaged changes. Preserve original failed/reconciled history.
 
 Issue7 records repeated pre-ingestion source failures. Add bounded source retries and safe phase/error-code receipts rather than relying on manual reruns or printing raw failures. Package source remains unchanged. Current-head CI/observer results must be inspected before declaring this follow-up verified.
+
+Dependency maintenance for PRs #14 and #15 uses the upstream pins for setup-node 7.2.0 and upload-artifact 7.0.2. Local foundation checks passed all 21 cases. Verify the ZIP artifact for sanitized test cases in the combined PR, then inspect the observer and npm reconciliation receipts for the merged revision.
